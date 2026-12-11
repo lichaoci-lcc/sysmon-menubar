@@ -1,1 +1,5 @@
-# placeholder
+.DS_Store
+build/
+dist/staging/
+dist/*.dmg.tmp
+mcache/
