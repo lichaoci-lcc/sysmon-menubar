@@ -20,7 +20,7 @@
 
 ## 安装
 
-1. 下载 [`dist/系统状态-1.0.0.dmg`](dist/系统状态-1.0.0.dmg)；
+1. 下载 [`SysMon-1.0.0.dmg`](https://github.com/lichaoci-lcc/sysmon-menubar/releases/latest/download/SysMon-1.0.0.dmg)；
 2. 打开 dmg，把「系统状态」拖进「应用程序」；
 3. 从「应用程序」或聚焦搜索（`Cmd + 空格` 输入「状态」）启动。
 
@@ -63,7 +63,7 @@ Apple Silicon 的芯片温度通过 `AppleSMC` 用户客户端读取（当前 ma
 Sources/main.swift      菜单栏 App（AppKit + SwiftUI 面板 + 采样）
 Sources/smc-helper.c    SMC 温度读取器（C）
 build.sh                一键构建（swiftc + clang + 签名）
-dist/                   发布用的 dmg
+dist/                   本地打包输出（发布走 Release 附件）
 ```
 
 ## License
@@ -96,7 +96,7 @@ A menu bar app for macOS that shows this machine's CPU, GPU, temperature, memory
 
 ## Install
 
-1. Download [`dist/系统状态-1.0.0.dmg`](dist/系统状态-1.0.0.dmg);
+1. Download [`SysMon-1.0.0.dmg`](https://github.com/lichaoci-lcc/sysmon-menubar/releases/latest/download/SysMon-1.0.0.dmg);
 2. Open the dmg and drag “系统状态” into Applications;
 3. Launch it from Applications or Spotlight (`Cmd + Space`, type “状态”).
 
@@ -138,7 +138,7 @@ Apple Silicon die temperatures come from the `AppleSMC` user client (no root req
 Sources/main.swift      menu bar app (AppKit + SwiftUI panel + sampling)
 Sources/smc-helper.c    SMC temperature reader (C)
 build.sh                one-shot build (swiftc + clang + signing)
-dist/                   released dmg
+dist/                   local packaging output (releases live on the Release page)
 ```
 
 ## License
